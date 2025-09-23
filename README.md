@@ -1,8 +1,7 @@
 # Fodoora App
 
 ## Overview:
-This Flutter application allows users to explore different food categories, view individual food items, and add items to their cart. It also includes authentication screens (Login and Sign Up) with a smooth tab-based interface. The app features a modern, visually appealing UI with interactive components, making it easy for users to browse, select food, and manage their accounts.
-
+This Flutter application allows users to explore different food categories, view individual food items, and add items to their cart. It also includes authentication screens (Login and Sign Up) with a smooth tab-based interface. The app features a modern, visually appealing UI with interactive components, making it easy for users to browse, select food.
 
 ## Key Features:
 Authentication:
